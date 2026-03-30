@@ -718,8 +718,7 @@ void setup() {
 
 
   twi.begin(SDA_OLED, SCL_OLED);
-  
-  display.begin(SSD1306_SWITCHCAPVCC, 0x3C);
+
   if (!display.begin(SSD1306_SWITCHCAPVCC, 0x3C)) {
     Serial.println(F("OLED display not found!"));
     while (true); // Stop here if display is not found
