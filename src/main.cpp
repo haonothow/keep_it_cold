@@ -689,10 +689,10 @@ void logloop() {
       for (auto& n : nodeTemps) {
         if (n.id == nodeID) {
           // use myTemp for self entry
-          f.printf("%s,%s,%.2f,%.2f,%.2f\n", tstamp, n.id.c_str(), temp, n.temp2, n.temp3);
+          f.printf("%s,%s,%.2f,%.2f,%.2f\n", tstamp.c_str(), n.id.c_str(), temp, n.temp2, n.temp3);
         } else {
           // use stored temps for other nodes
-          f.printf("%s,%s,%.2f,%.2f,%.2f\n", tstamp, n.id.c_str(), n.temp1, n.temp2, n.temp3);
+          f.printf("%s,%s,%.2f,%.2f,%.2f\n", tstamp.c_str(), n.id.c_str(), n.temp1, n.temp2, n.temp3);
         }
       }
       f.close();
