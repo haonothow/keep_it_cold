@@ -25,7 +25,6 @@
 #include <OneWire.h>
 #include <DallasTemperature.h>
 #include <vector>
-#include <Wire.h>
 #include <TimeLib.h>
 #include <DS3231.h>
 #include <LittleFS.h>
