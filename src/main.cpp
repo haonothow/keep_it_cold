@@ -441,7 +441,7 @@ void handleLoRaPacket(String incoming) {
       }
     }
     // creata new node entry
-    NodeTemp nt = {peerID, temp1, temp2, temp3, lu, hasrtc};
+    NodeTemp nt = {peerID, temp1, temp2, temp3, static_cast<time_t> (lu), hasrtc};
     nodeTemps.push_back(nt);
 
     // if a remote node has RTC and we don't, update time sync
